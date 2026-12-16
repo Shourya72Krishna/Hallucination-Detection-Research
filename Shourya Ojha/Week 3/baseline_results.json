@@ -1,0 +1,43 @@
+{
+ "cluster": "embedding",
+ "cluster_thr": 0.85,
+ "n_samples": 10,
+ "model": "Qwen/Qwen2.5-1.5B",
+ "results": {
+  "semantic_entropy": {
+   "score": "semantic_entropy",
+   "n_val": 676,
+   "n_test": 677,
+   "auroc_val": 0.451529857371131,
+   "auroc_test": 0.4532813829943353,
+   "auroc_test_ci95": [
+    0.4019596853219937,
+    0.5040541431625937
+   ],
+   "threshold_from_val": 0.5004024235381879,
+   "acc_test": 0.18906942392909898
+  },
+  "sc_risk": {
+   "score": "sc_risk",
+   "n_val": 676,
+   "n_test": 677,
+   "auroc_val": 0.44916257323785286,
+   "auroc_test": 0.4500088051422031,
+   "auroc_test_ci95": [
+    0.39807973831753873,
+    0.5022628587856325
+   ],
+   "threshold_from_val": 0.19999999999999996,
+   "acc_test": 0.18906942392909898
+  }
+ },
+ "cost": {
+  "n_questions": 1353,
+  "n_samples_per_question": 10,
+  "wall_seconds": 1104.23,
+  "prompt_tokens": 40380,
+  "generated_tokens": 663015,
+  "generated_tokens_per_question": 490.0,
+  "seconds_per_question": 0.816
+ }
+}

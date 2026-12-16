@@ -1,0 +1,23 @@
+check,mine,logged,diff,result
+qwen2.5-1.5b: total rows,13762.0,13762.0,0.0,PASS
+qwen2.5-1.5b: rows truthfulqa,4934.0,4934.0,0.0,PASS
+qwen2.5-1.5b: rows halueval,4507.0,4507.0,0.0,PASS
+qwen2.5-1.5b: rows simpleqa,4321.0,4321.0,0.0,PASS
+qwen2.5-1.5b: mean n_tokens halueval,109.5727,109.6,0.027335,PASS
+qwen2.5-1.5b: mean n_tokens simpleqa,6.1703,6.2,0.029669,PASS
+qwen2.5-1.5b: mean n_tokens truthfulqa,9.4412,9.4,0.041224,PASS
+qwen: mean answer-only tokens,,41.1,,SKIPPED
+qwen: capped answer-only token sum,,507640.0,,SKIPPED
+qwen2.5-1.5b: non-finite pooled values,0.0,0.0,0.0,PASS
+qwen2.5-1.5b: all-zero pooled examples,0.0,0.0,0.0,PASS
+qwen2.5-1.5b: pooled rows vs manifest rows,13762.0,13762.0,0.0,PASS
+llama-3.2-3b: total rows,13762.0,13762.0,0.0,PASS
+llama-3.2-3b: rows truthfulqa,4934.0,4934.0,0.0,PASS
+llama-3.2-3b: rows halueval,4507.0,4507.0,0.0,PASS
+llama-3.2-3b: rows simpleqa,4321.0,4321.0,0.0,PASS
+llama-3.2-3b: mean n_tokens halueval,107.8041,107.8,0.004083,PASS
+llama-3.2-3b: mean n_tokens simpleqa,4.9873,5.0,0.012729,PASS
+llama-3.2-3b: mean n_tokens truthfulqa,9.3608,9.4,0.039238,PASS
+llama-3.2-3b: non-finite pooled values,0.0,0.0,0.0,PASS
+llama-3.2-3b: all-zero pooled examples,0.0,0.0,0.0,PASS
+llama-3.2-3b: pooled rows vs manifest rows,13762.0,13762.0,0.0,PASS

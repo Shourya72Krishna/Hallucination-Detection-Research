@@ -1,0 +1,19 @@
+model,dataset,check,diff,ci95,significant
+qwen2.5-1.5b,truthfulqa,logreg_cv minus mass_mean (each at its own best layer),0.169,"[+0.136, +0.207]",YES
+qwen2.5-1.5b,truthfulqa,logreg_cv: best layer 16 minus layer 0 (words only),0.114,"[+0.084, +0.144]",YES
+qwen2.5-1.5b,truthfulqa,mass_mean: best layer 16 minus layer 0 (words only),0.082,"[+0.051, +0.112]",YES
+qwen2.5-1.5b,halueval,logreg_cv minus mass_mean (each at its own best layer),0.027,"[-0.014, +0.075]",no
+qwen2.5-1.5b,halueval,logreg_cv: best layer 16 minus layer 0 (words only),0.022,"[-0.019, +0.061]",no
+qwen2.5-1.5b,halueval,mass_mean: best layer 16 minus layer 0 (words only),0.105,"[+0.054, +0.159]",YES
+qwen2.5-1.5b,simpleqa,logreg_cv minus mass_mean (each at its own best layer),0.013,"[-0.075, +0.102]",no
+qwen2.5-1.5b,simpleqa,logreg_cv: best layer 20 minus layer 0 (words only),0.009,"[-0.083, +0.100]",no
+qwen2.5-1.5b,simpleqa,mass_mean: best layer 24 minus layer 0 (words only),0.176,"[+0.036, +0.323]",YES
+llama-3.2-3b,truthfulqa,logreg_cv minus mass_mean (each at its own best layer),0.106,"[+0.077, +0.138]",YES
+llama-3.2-3b,truthfulqa,logreg_cv: best layer 12 minus layer 0 (words only),0.095,"[+0.064, +0.125]",YES
+llama-3.2-3b,truthfulqa,mass_mean: best layer 12 minus layer 0 (words only),0.12,"[+0.090, +0.150]",YES
+llama-3.2-3b,halueval,logreg_cv minus mass_mean (each at its own best layer),0.034,"[+0.008, +0.063]",YES
+llama-3.2-3b,halueval,logreg_cv: best layer 12 minus layer 0 (words only),0.029,"[-0.002, +0.056]",no
+llama-3.2-3b,halueval,mass_mean: best layer 16 minus layer 0 (words only),0.067,"[+0.019, +0.114]",YES
+llama-3.2-3b,simpleqa,logreg_cv minus mass_mean (each at its own best layer),0.028,"[-0.043, +0.105]",no
+llama-3.2-3b,simpleqa,logreg_cv: best layer 8 minus layer 0 (words only),0.022,"[-0.047, +0.097]",no
+llama-3.2-3b,simpleqa,mass_mean: best layer 16 minus layer 0 (words only),0.084,"[-0.041, +0.217]",no

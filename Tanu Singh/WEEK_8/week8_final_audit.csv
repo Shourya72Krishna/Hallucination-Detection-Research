@@ -1,0 +1,6 @@
+Task,Rows,Status
+Generalisation cross-check,144,All available
+Sweep cross-check,36,All PASS
+Four-method AUROC,4,Generated
+Paired method comparisons,6,Generated; interpret cautiously
+Compute-cost comparison,3,Generated; workloads differ

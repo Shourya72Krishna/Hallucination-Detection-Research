@@ -1,0 +1,2 @@
+model,dataset,n_scored,ptok_mean,vtok_mean,gtok_mean,sec_per_ex_ptrue,sec_per_ex_verbal
+qwen2.5-1.5b,halueval,1353,143.2668,275.2668,5.9468,0.0426,0.1045

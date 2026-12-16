@@ -1,0 +1,13 @@
+model,dataset,probe,layer,val_auroc,test_auroc,test_accuracy
+llama-3.2-3b,halueval,logreg,16,0.702 ± 0.013,0.655 ± 0.012,0.730 ± 0.009
+llama-3.2-3b,halueval,mass_mean,16,0.681 ± 0.004,0.696 ± 0.001,0.695 ± 0.003
+llama-3.2-3b,simpleqa,logreg,8,0.737 ± 0.021,0.616 ± 0.039,0.935 ± 0.005
+llama-3.2-3b,simpleqa,mass_mean,16,0.698 ± 0.015,0.665 ± 0.014,0.659 ± 0.015
+llama-3.2-3b,truthfulqa,logreg,12,0.919 ± 0.004,0.895 ± 0.005,0.820 ± 0.007
+llama-3.2-3b,truthfulqa,mass_mean,12,0.830 ± 0.003,0.793 ± 0.007,0.709 ± 0.009
+qwen2.5-1.5b,halueval,logreg,12,0.709 ± 0.011,0.650 ± 0.013,0.730 ± 0.011
+qwen2.5-1.5b,halueval,mass_mean,16,0.665 ± 0.003,0.696 ± 0.002,0.705 ± 0.004
+qwen2.5-1.5b,simpleqa,logreg,16,0.718 ± 0.025,0.613 ± 0.033,0.923 ± 0.007
+qwen2.5-1.5b,simpleqa,mass_mean,24,0.681 ± 0.031,0.661 ± 0.026,0.618 ± 0.028
+qwen2.5-1.5b,truthfulqa,logreg,16,0.894 ± 0.003,0.911 ± 0.003,0.823 ± 0.011
+qwen2.5-1.5b,truthfulqa,mass_mean,16,0.769 ± 0.004,0.746 ± 0.006,0.676 ± 0.004

@@ -1,0 +1,8 @@
+,value
+cross cells,24
+cross mean AUROC > 0.5,2
+cross CI entirely below 0.5,13
+cross CI entirely above 0.5,0
+cross AUROC range,"(0.306, 0.518)"
+same-dataset AUROC range,"(0.661, 0.911)"
+cross cells with layer-0 AUROC < 0.5,16

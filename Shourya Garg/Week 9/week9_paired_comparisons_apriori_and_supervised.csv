@@ -1,0 +1,7 @@
+comparison,difference,ci_low,ci_high,significant
+Probe minus P(true),0.121,0.054,0.187,True
+Probe minus Verbalised confidence,0.101,0.033,0.165,True
+Probe minus Semantic entropy (a priori: high = hallucination),0.222,0.144,0.297,True
+Probe minus Self-consistency (a priori: high = true),0.225,0.143,0.302,True
+Probe minus TF-IDF answer text (supervised),-0.013,-0.062,0.034,False
+Probe minus TF-IDF question text (supervised),-0.002,-0.062,0.061,False

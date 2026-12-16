@@ -1,0 +1,4 @@
+Method,Dataset,Examples Scored,Samples per Question,Prompt Tokens per Example,Generated Tokens per Example,Seconds per Example,Total Runtime (seconds)
+Week 3 Baseline (Semantic Entropy / Self-Consistency),HaluEval,1353,10,29.844789356984478,490.03325942350335,0.816,1104.23
+P(true),HaluEval,80,1,150.85,5.8625,0.0543,4.344
+Verbalised Confidence,HaluEval,80,1,150.85,282.85,0.0792,6.336

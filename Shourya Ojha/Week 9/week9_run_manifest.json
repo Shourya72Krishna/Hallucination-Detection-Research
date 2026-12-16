@@ -1,0 +1,24 @@
+{
+  "run_timestamp_utc": "2026-11-02T14:45:08.288875+00:00",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "seed": 42,
+  "models": {
+    "qwen2.5-1.5b": "Qwen/Qwen2.5-1.5B"
+  },
+  "datasets": [
+    "halueval"
+  ],
+  "splits": [
+    "val",
+    "test"
+  ],
+  "max_per_split": null,
+  "batch_size": 8,
+  "max_answer_tokens": 256,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.21.0",
+  "sklearn": "1.6.1",
+  "cuda_available": true,
+  "gpu": "Tesla T4"
+}

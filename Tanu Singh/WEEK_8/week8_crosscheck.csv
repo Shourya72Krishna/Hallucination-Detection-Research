@@ -1,0 +1,37 @@
+check,n_seeds,mean_diff,std_diff,result
+llama-3.2-3b | logreg_cv | halueval->halueval | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | halueval->simpleqa | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | halueval->truthfulqa | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | simpleqa->halueval | L8,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | simpleqa->simpleqa | L8,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | simpleqa->truthfulqa | L8,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | truthfulqa->halueval | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | truthfulqa->simpleqa | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | logreg_cv | truthfulqa->truthfulqa | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | halueval->halueval | L16,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | halueval->simpleqa | L16,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | halueval->truthfulqa | L16,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | simpleqa->halueval | L16,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | simpleqa->simpleqa | L16,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | simpleqa->truthfulqa | L16,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | truthfulqa->halueval | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | truthfulqa->simpleqa | L12,0,,,SKIPPED (no per-seed rows)
+llama-3.2-3b | mass_mean | truthfulqa->truthfulqa | L12,0,,,SKIPPED (no per-seed rows)
+qwen2.5-1.5b | logreg_cv | halueval->halueval | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | halueval->simpleqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | halueval->truthfulqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | simpleqa->halueval | L20,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | simpleqa->simpleqa | L20,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | simpleqa->truthfulqa | L20,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | truthfulqa->halueval | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | truthfulqa->simpleqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | logreg_cv | truthfulqa->truthfulqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | halueval->halueval | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | halueval->simpleqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | halueval->truthfulqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | simpleqa->halueval | L24,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | simpleqa->simpleqa | L24,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | simpleqa->truthfulqa | L24,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | truthfulqa->halueval | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | truthfulqa->simpleqa | L16,5,0.0,0.0,PASS
+qwen2.5-1.5b | mass_mean | truthfulqa->truthfulqa | L16,5,0.0,0.0,PASS

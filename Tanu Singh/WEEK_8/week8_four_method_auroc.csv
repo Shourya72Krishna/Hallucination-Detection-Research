@@ -1,0 +1,5 @@
+method,test_auroc,direction
+P_true,0.5694444444444444,1
+Verbalised_confidence,0.4479166666666667,-1
+Semantic_entropy,0.5208333333333333,-1
+Self_consistency,0.48263888888888884,1

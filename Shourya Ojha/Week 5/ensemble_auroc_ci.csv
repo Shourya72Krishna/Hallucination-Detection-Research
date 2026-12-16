@@ -1,0 +1,13 @@
+model,dataset,probe,layer,ensemble_test_auroc,ci95
+qwen2.5-1.5b,truthfulqa,mass_mean,16,0.747,"[0.707, 0.783]"
+qwen2.5-1.5b,truthfulqa,logreg,16,0.916,"[0.897, 0.936]"
+qwen2.5-1.5b,halueval,mass_mean,16,0.696,"[0.650, 0.744]"
+qwen2.5-1.5b,halueval,logreg,12,0.659,"[0.602, 0.715]"
+qwen2.5-1.5b,simpleqa,mass_mean,24,0.664,"[0.559, 0.759]"
+qwen2.5-1.5b,simpleqa,logreg,16,0.623,"[0.499, 0.746]"
+llama-3.2-3b,truthfulqa,mass_mean,12,0.793,"[0.756, 0.827]"
+llama-3.2-3b,truthfulqa,logreg,12,0.899,"[0.876, 0.920]"
+llama-3.2-3b,halueval,mass_mean,16,0.696,"[0.648, 0.743]"
+llama-3.2-3b,halueval,logreg,16,0.663,"[0.611, 0.719]"
+llama-3.2-3b,simpleqa,mass_mean,16,0.667,"[0.566, 0.762]"
+llama-3.2-3b,simpleqa,logreg,8,0.628,"[0.494, 0.753]"

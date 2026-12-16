@@ -1,0 +1,3 @@
+{'gpu': 'Tesla T4', 'verbal_parse_failures': 0, 'n': 1353}
+SE/SC cost source: default (Person 3 logged) (measured on the GPU of whoever produced it, NOT necessarily this one)
+Probe cost = one forward pass with hidden states (logistic regression itself is negligible). Batch size 1 for every method.

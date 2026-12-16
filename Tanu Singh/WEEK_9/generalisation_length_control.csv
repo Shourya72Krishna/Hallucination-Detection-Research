@@ -1,0 +1,7 @@
+model,dataset,length_only_auroc
+qwen2.5-1.5b,truthfulqa,0.5260066526610645
+qwen2.5-1.5b,halueval,0.4677585042998445
+qwen2.5-1.5b,simpleqa,0.4197110709820809
+llama-3.2-3b,truthfulqa,0.527717962184874
+llama-3.2-3b,halueval,0.47301223914766216
+llama-3.2-3b,simpleqa,0.4103694957633005

@@ -1,0 +1,5 @@
+method,n_common,n_hallucinated,n_true,matched_test_auroc
+P(true),40,4,36,0.5694444444444444
+Verbalised confidence,40,4,36,0.5520833333333334
+Semantic entropy,40,4,36,0.5208333333333334
+Self-consistency risk,40,4,36,0.4826388888888889

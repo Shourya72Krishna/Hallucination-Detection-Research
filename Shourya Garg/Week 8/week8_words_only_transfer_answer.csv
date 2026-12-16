@@ -1,0 +1,4 @@
+,truthfulqa,halueval,simpleqa
+truthfulqa,0.813,0.457,0.548
+halueval,0.458,0.688,0.483
+simpleqa,0.465,0.517,0.56

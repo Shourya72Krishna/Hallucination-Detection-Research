@@ -1,0 +1,8 @@
+method,test_auroc,ci_low,ci_high
+Probe,0.675,0.619,0.728
+P(true),0.554,0.49,0.615
+Verbalised confidence,0.574,0.52,0.627
+Semantic entropy (a priori: high = hallucination),0.453,0.404,0.506
+Self-consistency (a priori: high = true),0.45,0.397,0.502
+TF-IDF answer text (supervised),0.688,0.635,0.739
+TF-IDF question text (supervised),0.677,0.622,0.728
